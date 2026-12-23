@@ -1,0 +1,6 @@
+{
+  "name": "Brasil Estranho — 54 lugares que não parecem Brasil",
+  "description": "Guia em PDF colorido de 125 páginas do canal Brasil no Mapa com 54 lugares surpreendentes nos 26 estados e no DF, mapas, números e como chegar em cada um.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

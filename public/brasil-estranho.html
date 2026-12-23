@@ -1,0 +1,1436 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brasil Estranho — 54 lugares do Brasil que não parecem Brasil</title>
+  <meta name="description" content="Guia em PDF colorido de 125 páginas do canal Brasil no Mapa com 54 lugares surpreendentes nos 26 estados e no DF, mapas, números e como chegar em cada um.">
+  <meta property="og:title" content="Brasil Estranho — 54 lugares que não parecem Brasil">
+  <meta property="og:description" content="Guia em PDF colorido de 125 páginas do canal Brasil no Mapa com 54 lugares surpreendentes nos 26 estados e no DF.">
+  <meta property="og:type" content="website">
+
+  <!-- Fontes do Google Fonts: Anton, Playfair Display (itálico) e Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,400;1,600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==============================================================
+       IDENTIDADE VISUAL — CANAL BRASIL NO MAPA
+       ============================================================== */
+    :root {
+      --grafite: #25231F;
+      --grafite-fundo: #1C1A17;
+      --grafite-cartao: #2E2B26;
+      --papel: #F5F0E6;
+      --papel-quente: #ECE4D3;
+      --papel-cartao: #FAF7F1;
+      --amarelo: #F2C230;
+      --amarelo-hover: #FFD043;
+      --vermelho: #B71C1C;
+      --texto: #1E1D1B;
+      --texto-suave: #555047;
+      --font-display: 'Anton', Impact, sans-serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      color: var(--texto);
+      background: var(--grafite);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+      -webkit-font-smoothing: antialiased;
+    }
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    /* Texturas sutis de atlas antigo e papel */
+    .sec-dark {
+      background-color: var(--grafite);
+      color: var(--papel);
+      background-image:
+        radial-gradient(circle at 18% 20%, rgba(242,194,48,0.055), transparent 42%),
+        radial-gradient(circle at 82% 76%, rgba(183,28,28,0.06), transparent 40%),
+        linear-gradient(rgba(245,240,230,0.032) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(245,240,230,0.032) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 64px 64px, 64px 64px;
+      border-bottom: 1px solid rgba(245,240,230,0.1);
+    }
+
+    .sec-paper {
+      background-color: var(--papel);
+      color: var(--texto);
+      background-image:
+        radial-gradient(rgba(37,35,31,0.04) 0.75px, transparent 0.75px),
+        linear-gradient(rgba(37,35,31,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(37,35,31,0.025) 1px, transparent 1px);
+      background-size: 20px 20px, 72px 72px, 72px 72px;
+      border-bottom: 1px solid rgba(37,35,31,0.12);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .sec-pad { padding: 56px 0; }
+    @media (min-width: 768px) {
+      .sec-pad { padding: 80px 0; }
+      .container { padding: 0 32px; }
+    }
+
+    /* Tipografia */
+    .kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .sec-dark .kicker { color: var(--amarelo); }
+    .sec-paper .kicker { color: var(--vermelho); }
+
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      text-transform: uppercase;
+      font-weight: 400;
+      text-wrap: balance;
+    }
+    .h2-title {
+      font-size: clamp(1.95rem, 5vw, 2.7rem);
+      line-height: 1.02;
+      letter-spacing: 0.015em;
+    }
+    .italic-lead {
+      font-family: var(--font-serif);
+      font-style: italic;
+    }
+    .tabular { font-variant-numeric: tabular-nums; }
+    .center { text-align: center; }
+
+    /* Botão principal padronizado (amarelo + texto grafite) */
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 54px;
+      padding: 14px 28px;
+      border-radius: 4px;
+      background: var(--amarelo);
+      color: var(--grafite);
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow: 0 10px 28px rgba(242,194,48,0.24);
+      transition: transform 0.18s ease, background 0.18s ease;
+      white-space: nowrap;
+      border: 0;
+      cursor: pointer;
+    }
+    .btn-cta:hover { background: var(--amarelo-hover); transform: translateY(-1px); }
+    .btn-cta:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 3px; }
+    .btn-cta-block { width: 100%; }
+
+    @keyframes pulseCta {
+      0%, 100% { box-shadow: 0 10px 28px rgba(242,194,48,0.26), 0 0 0 0 rgba(242,194,48,0.38); }
+      50% { box-shadow: 0 14px 32px rgba(242,194,48,0.36), 0 0 0 10px rgba(242,194,48,0); }
+    }
+    .btn-pulse { animation: pulseCta 2.8s cubic-bezier(0.16,1,0.3,1) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .btn-pulse { animation: none; }
+    }
+
+    /* Mockup 3D da capa */
+    .book-stage {
+      perspective: 1400px;
+      display: flex;
+      justify-content: center;
+      padding: 16px 0;
+    }
+    .book-3d {
+      position: relative;
+      width: 245px;
+      aspect-ratio: 3 / 4.2;
+      transform-style: preserve-3d;
+      transform: rotateY(-15deg) rotateX(4deg);
+      transition: transform 0.35s cubic-bezier(0.16,1,0.3,1);
+      border-radius: 2px 6px 6px 2px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.55), 0 8px 20px rgba(0,0,0,0.4);
+      background: #1C1A17;
+    }
+    .book-stage:hover .book-3d { transform: rotateY(-7deg) rotateX(2deg) translateY(-4px); }
+    .book-3d::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 26px;
+      height: 100%;
+      background: linear-gradient(90deg, #151411, #2c2924 50%, #191815);
+      transform: rotateY(-90deg) translateX(-13px) translateZ(13px);
+      border-radius: 3px 0 0 3px;
+    }
+    .book-3d::after {
+      content: '';
+      position: absolute;
+      top: 3px;
+      right: -12px;
+      width: 13px;
+      height: calc(100% - 6px);
+      background: repeating-linear-gradient(90deg, #F5F0E6 0 1.5px, #D4CBB8 1.5px 2.5px);
+      transform: rotateY(90deg) translateZ(-6px);
+      border-radius: 0 2px 2px 0;
+    }
+    .book-cover-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 2px 6px 6px 2px;
+      border: 1px solid rgba(245,240,230,0.18);
+    }
+    @media (min-width: 768px) {
+      .book-3d { width: 300px; }
+    }
+
+    /* 1. HERO */
+    .hero { padding: 30px 0 56px; }
+    @media (min-width: 768px) { .hero { padding: 48px 0 76px; } }
+    .masthead {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+      text-align: center;
+      color: rgba(245,240,230,0.75);
+    }
+    .masthead strong { color: var(--amarelo); font-weight: 700; }
+    @media (min-width: 768px) { .masthead { text-align: left; } }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (min-width: 768px) {
+      .hero-grid { grid-template-columns: 1.25fr 0.9fr; gap: 40px; }
+      .masthead { margin-bottom: 38px; }
+    }
+    .hero-copy { text-align: center; }
+    @media (min-width: 768px) { .hero-copy { text-align: left; } }
+    .hero h1 {
+      font-size: clamp(2.45rem, 7vw, 4rem);
+      line-height: 0.98;
+      letter-spacing: 0.015em;
+      color: var(--papel);
+    }
+    .hero-sub {
+      margin-top: 18px;
+      font-size: clamp(1.12rem, 2.5vw, 1.32rem);
+      line-height: 1.5;
+      color: rgba(245,240,230,0.9);
+    }
+    .hero-cta-wrap {
+      margin-top: 26px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    @media (min-width: 768px) { .hero-cta-wrap { align-items: flex-start; } }
+    .hero-meta {
+      font-size: 13px;
+      color: rgba(245,240,230,0.8);
+    }
+    .hero-meta strong { color: var(--amarelo); }
+    .hero-book-mobile { margin-top: 24px; }
+    .hero-book-desktop { display: none; }
+    @media (min-width: 768px) {
+      .hero-book-mobile { display: none; }
+      .hero-book-desktop { display: block; }
+    }
+
+    /* 2. ABERTURA DO MISTÉRIO */
+    .mystery-box { max-width: 680px; margin: 0 auto; text-align: center; }
+    .mystery-box p + p { margin-top: 18px; }
+    .mystery-line { font-size: clamp(1.06rem, 2.3vw, 1.2rem); line-height: 1.65; }
+    .mystery-punch {
+      margin-top: 24px;
+      font-size: clamp(1.45rem, 3.6vw, 1.85rem);
+      line-height: 1.28;
+      color: var(--grafite);
+    }
+
+    /* 3. DO CANAL PARA O LIVRO */
+    .split-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    @media (min-width: 768px) { .split-2 { grid-template-columns: 1fr 1fr; gap: 48px; } }
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #141310;
+      border: 1px solid rgba(245,240,230,0.18);
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+    }
+    .video-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .channel-stats {
+      margin-top: 18px;
+      font-size: 13px;
+      color: var(--amarelo);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* 4. GRADE DE 6 CARTÕES (O QUE TEM DENTRO) */
+    .grid-6 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 38px;
+    }
+    @media (min-width: 600px) { .grid-6 { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 900px) { .grid-6 { grid-template-columns: repeat(3, 1fr); gap: 20px; } }
+    .card-light {
+      background: var(--papel-cartao);
+      border: 1px solid rgba(37,35,31,0.14);
+      border-radius: 4px;
+      padding: 22px;
+    }
+    .icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 4px;
+      background: var(--grafite);
+      color: var(--amarelo);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .card-light h3 { font-size: 1.2rem; margin-bottom: 6px; color: var(--grafite); }
+    .card-light p { font-size: 14.5px; color: #4E4A42; line-height: 1.58; }
+
+    /* 5. CARROSSEL / GRADE "FOLHEIE POR DENTRO" */
+    .carousel-head {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    @media (min-width: 640px) {
+      .carousel-head { flex-direction: row; align-items: flex-end; justify-content: space-between; }
+    }
+    .carousel-arrows { display: flex; gap: 8px; }
+    @media (min-width: 960px) { .carousel-arrows { display: none; } }
+    .arrow-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 4px;
+      border: 1px solid rgba(245,240,230,0.28);
+      background: transparent;
+      color: var(--papel);
+      font-size: 20px;
+      cursor: pointer;
+    }
+    .arrow-btn:disabled { opacity: 0.35; cursor: default; }
+
+    .carousel-track {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      padding-bottom: 8px;
+    }
+    .carousel-track::-webkit-scrollbar { display: none; }
+    @media (min-width: 960px) {
+      .carousel-track {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        overflow: visible;
+      }
+    }
+    .page-slide {
+      flex: 0 0 82vw;
+      max-width: 330px;
+      scroll-snap-align: start;
+    }
+    @media (min-width: 960px) { .page-slide { flex: none; max-width: none; } }
+    .page-frame {
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--papel-cartao);
+      border: 1px solid rgba(245,240,230,0.18);
+      box-shadow: 0 14px 34px rgba(0,0,0,0.38);
+      aspect-ratio: 3 / 4;
+    }
+    .page-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .page-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      box-shadow: inset 0 0 40px rgba(18,16,13,0.32);
+      pointer-events: none;
+    }
+    .page-slide figcaption {
+      margin-top: 10px;
+      font-size: 13px;
+      color: rgba(245,240,230,0.82);
+    }
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 18px;
+    }
+    @media (min-width: 960px) { .carousel-dots { display: none; } }
+    .dot-btn {
+      width: 10px;
+      height: 10px;
+      border-radius: 99px;
+      border: 0;
+      background: rgba(245,240,230,0.3);
+      cursor: pointer;
+      transition: width 0.2s ease, background 0.2s ease;
+    }
+    .dot-btn.active { width: 28px; background: var(--amarelo); }
+
+    /* 6. AMOSTRA DE LUGARES */
+    .places-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 38px;
+    }
+    @media (min-width: 600px) { .places-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 900px) { .places-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+    .place-card {
+      background: var(--papel-cartao);
+      border: 1px solid rgba(37,35,31,0.14);
+      border-radius: 4px;
+      padding: 20px;
+    }
+    .place-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--texto-suave);
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(37,35,31,0.1);
+    }
+    .place-meta .num { color: var(--vermelho); font-weight: 700; }
+    .place-card h3 { font-size: 1.25rem; margin-top: 12px; color: var(--grafite); }
+    .place-card p { margin-top: 6px; font-size: 14.5px; color: #4E4A42; }
+    .places-more {
+      background: var(--grafite);
+      color: var(--papel);
+      border-radius: 4px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+    }
+    @media (min-width: 600px) { .places-more { grid-column: span 2; } }
+    .places-more .big {
+      font-family: var(--font-display);
+      font-size: 2.35rem;
+      line-height: 1;
+      color: var(--amarelo);
+    }
+
+    /* 7. PARA QUEM É */
+    .grid-4-dark {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 38px;
+    }
+    @media (min-width: 680px) { .grid-4-dark { grid-template-columns: repeat(2, 1fr); } }
+    .card-dark {
+      background: var(--grafite-cartao);
+      border: 1px solid rgba(245,240,230,0.14);
+      border-radius: 4px;
+      padding: 22px;
+    }
+    .card-dark h3 { font-size: 1.2rem; color: var(--papel); margin-bottom: 6px; }
+    .card-dark p { font-size: 14.5px; color: rgba(245,240,230,0.82); }
+
+    /* 8. BÔNUS INCLUÍDOS */
+    .bonus-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 38px;
+    }
+    @media (min-width: 820px) { .bonus-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    /* 9. POR QUE CONFIAR */
+    .seal-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--vermelho);
+      color: var(--papel);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 10px 16px;
+      border-radius: 4px;
+      margin-top: 16px;
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 32px;
+    }
+    @media (min-width: 600px) { .trust-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 900px) { .trust-grid { grid-template-columns: repeat(4, 1fr); } }
+
+    /* 10. OFERTA & 11. GARANTIA */
+    .offer-wrap { max-width: 560px; margin: 0 auto; }
+    .offer-box {
+      background: var(--papel-cartao);
+      border: 2px solid var(--grafite);
+      border-radius: 6px;
+      padding: 32px 24px;
+      box-shadow: 0 24px 56px rgba(37,35,31,0.12);
+    }
+    @media (min-width: 600px) { .offer-box { padding: 40px 36px; } }
+    .offer-head {
+      text-align: center;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(37,35,31,0.15);
+    }
+    .price-row {
+      margin-top: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: baseline;
+      gap: 6px;
+      color: var(--grafite);
+    }
+    .price-cur { font-family: var(--font-display); font-size: 1.6rem; color: var(--texto-suave); }
+    .price-val { font-family: var(--font-display); font-size: 4rem; line-height: 1; }
+    .offer-list {
+      list-style: none;
+      margin: 24px 0 28px;
+      display: grid;
+      gap: 12px;
+      font-size: 15px;
+    }
+    .offer-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .check-badge {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      border-radius: 3px;
+      background: var(--grafite);
+      color: var(--amarelo);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .pay-trust {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--texto-suave);
+    }
+    .guarantee-box {
+      margin-top: 22px;
+      background: var(--papel-quente);
+      border: 1px solid rgba(37,35,31,0.16);
+      border-radius: 6px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+    }
+    @media (min-width: 600px) {
+      .guarantee-box { flex-direction: row; text-align: left; align-items: flex-start; }
+    }
+    .seal-7 {
+      width: 66px;
+      height: 66px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      border: 2px solid var(--vermelho);
+      background: var(--papel-cartao);
+      color: var(--vermelho);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .seal-7 strong { font-family: var(--font-display); font-size: 1.55rem; line-height: 1; }
+    .seal-7 span { font-size: 9px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+
+    /* 12. FAQ ACORDEÃO */
+    .faq-list {
+      max-width: 740px;
+      margin: 34px auto 0;
+      border-top: 1px solid rgba(245,240,230,0.15);
+    }
+    .faq-item { border-bottom: 1px solid rgba(245,240,230,0.15); }
+    .faq-q {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      color: var(--papel);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      font-weight: 600;
+      text-align: left;
+      padding: 20px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      cursor: pointer;
+    }
+    .faq-q:hover { color: var(--amarelo); }
+    .faq-icon { color: var(--amarelo); font-size: 20px; transition: transform 0.2s ease; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-a {
+      display: none;
+      padding: 0 20px 20px 0;
+      font-size: 15px;
+      color: rgba(245,240,230,0.82);
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* 13. CHAMADA FINAL */
+    .final-grid {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+      text-align: center;
+    }
+    @media (min-width: 768px) {
+      .final-grid { flex-direction: row; text-align: left; justify-content: space-between; gap: 48px; }
+      .final-grid > * { flex: 1; }
+    }
+
+    /* 14. RODAPÉ */
+    footer {
+      background: var(--grafite-fundo);
+      color: rgba(245,240,230,0.75);
+      padding: 40px 20px;
+      text-align: center;
+      border-top: 1px solid rgba(245,240,230,0.1);
+      font-size: 13px;
+    }
+    footer .brand { color: var(--papel); font-weight: 600; margin-bottom: 12px; }
+    .footer-links { display: flex; justify-content: center; gap: 22px; margin-bottom: 16px; }
+    .footer-links button {
+      background: none;
+      border: 0;
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .footer-links button:hover { color: var(--amarelo); }
+    footer .legal {
+      max-width: 580px;
+      margin: 0 auto;
+      font-size: 12px;
+      color: rgba(245,240,230,0.58);
+    }
+
+    /* 15. BARRA FIXA MOBILE */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      background: rgba(28,26,23,0.97);
+      border-top: 1px solid rgba(245,240,230,0.16);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transform: translateY(105%);
+      transition: transform 0.22s ease;
+      box-shadow: 0 -8px 24px rgba(0,0,0,0.4);
+    }
+    .mobile-bar.visible { transform: translateY(0); }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+    .mobile-bar-price strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      color: var(--amarelo);
+      line-height: 1;
+    }
+    .mobile-bar-price span { font-size: 11px; color: rgba(245,240,230,0.75); }
+    .mobile-bar a {
+      background: var(--amarelo);
+      color: var(--grafite);
+      font-family: var(--font-display);
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 4px;
+      white-space: nowrap;
+      text-transform: uppercase;
+    }
+
+    /* Modal simples para Termos e Privacidade */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(0,0,0,0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-bg.open { display: flex; }
+    .modal-box {
+      width: 100%;
+      max-width: 440px;
+      background: var(--papel-cartao);
+      color: var(--texto);
+      border-radius: 6px;
+      padding: 26px;
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 32px;
+      height: 32px;
+      border: 0;
+      background: transparent;
+      font-size: 22px;
+      cursor: pointer;
+      color: var(--texto-suave);
+    }
+    .modal-box h3 { font-size: 1.5rem; margin-bottom: 12px; color: var(--grafite); }
+    .modal-box p { font-size: 14px; color: #4E4A42; margin-bottom: 10px; }
+
+    .cta-center { margin-top: 38px; text-align: center; }
+    .cta-center .btn-cta { width: 100%; max-width: 360px; }
+  </style>
+</head>
+<body>
+
+  <!-- ==============================================================
+       1. PRIMEIRA DOBRA (HERO)
+       TROCAR: [CAPA.png] pela imagem real da capa do e-book
+       LINK DO CHECKOUT: https://pay.kiwify.com.br/pHIFmL7
+       ============================================================== -->
+  <section class="sec-dark hero" id="hero">
+    <div class="container">
+      <div class="masthead">
+        <strong>Brasil no Mapa</strong> &nbsp;·&nbsp; Edição Digital em PDF
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1>54 lugares do Brasil que não parecem Brasil.</h1>
+          <p class="hero-sub italic-lead">
+            Uma cidade americana na Amazônia. Uma ilha onde é proibido desembarcar. Uma igreja que sai da água quando a seca chega. Tudo isso é Brasil.
+          </p>
+
+          <!-- Capa no celular (aparece antes do botão para leitura imediata) -->
+          <div class="hero-book-mobile">
+            <div class="book-stage">
+              <div class="book-3d">
+                <!-- TROCAR IMAGEM: substitua [CAPA.png] pelo arquivo da sua capa -->
+                <img class="book-cover-img" src="[CAPA.png]" alt="Capa do e-book Brasil Estranho: 54 lugares do Brasil que não parecem Brasil">
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-cta-wrap">
+            <!-- Link de checkout Kiwify configurado -->
+            <a href="https://pay.kiwify.com.br/pHIFmL7" class="btn-cta btn-pulse">QUERO O BRASIL ESTRANHO →</a>
+            <p class="hero-meta tabular">
+              PDF com acesso imediato · <strong>R$ 27,99</strong> · Garantia de 7 dias
+            </p>
+          </div>
+        </div>
+
+        <!-- Capa no computador -->
+        <div class="hero-book-desktop">
+          <div class="book-stage">
+            <div class="book-3d">
+              <!-- TROCAR IMAGEM: substitua [CAPA.png] pelo arquivo da sua capa -->
+              <img class="book-cover-img" src="[CAPA.png]" alt="Capa do e-book Brasil Estranho: 54 lugares do Brasil que não parecem Brasil">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       2. ABERTURA DO MISTÉRIO
+       ============================================================== -->
+  <section class="sec-paper sec-pad">
+    <div class="container">
+      <div class="mystery-box">
+        <p class="kicker">O mapa que a escola não mostrou</p>
+        <p class="mystery-line">
+          No meio do Pará existe uma vila construída por <strong>Henry Ford</strong> com casas de madeira no estilo dos Estados Unidos.
+        </p>
+        <p class="mystery-line">
+          A 35 km da costa de São Paulo existe uma ilha controlada pela Marinha onde <strong>desembarcar é proibido</strong>.
+        </p>
+        <p class="mystery-line">
+          Em Santa Catarina há um vale com estética tirolesa; no Piauí, milhares de pinturas feitas <strong>há mais de 10 mil anos</strong>.
+        </p>
+        <p class="mystery-punch italic-lead">
+          E você provavelmente nunca ouviu falar da maioria deles.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       3. DO CANAL PARA O LIVRO
+       TROCAR: [EMBED_VIDEO] pelo código iframe de incorporação do YouTube
+       ============================================================== -->
+  <section class="sec-dark sec-pad">
+    <div class="container">
+      <div class="split-2">
+        <div>
+          <p class="kicker">Do YouTube para o papel</p>
+          <h2 class="h2-title">Por que um vídeo virou um livro de 125 páginas?</h2>
+          <p style="margin-top:16px; color:rgba(245,240,230,0.86); font-size:15.5px;">
+            Quem acompanha o canal <strong>Brasil no Mapa (@brasilnomapas)</strong> conhece vídeos como <em>&ldquo;O lugar mais estranho de cada estado brasileiro&rdquo;</em> e <em>&ldquo;Por que quase ninguém mora no litoral do Amapá&rdquo;</em>.
+          </p>
+          <p style="margin-top:14px; color:rgba(245,240,230,0.86); font-size:15.5px;">
+            No YouTube, cada lugar cabe em poucos segundos. Aqui, a pesquisa foi ampliada: <strong>2 lugares em cada estado e no DF</strong>, com mapas, números checados e guia prático de como chegar.
+          </p>
+          <div class="channel-stats tabular">
+            <span>54 lugares</span><span>·</span><span>27 estados e DF</span><span>·</span><span>5 regiões</span>
+          </div>
+        </div>
+
+        <div class="video-wrap">
+          <!-- TROCAR VÍDEO: substitua [EMBED_VIDEO] pelo iframe do YouTube, exemplo:
+               <iframe src="https://www.youtube.com/embed/ID_DO_VIDEO" title="Brasil no Mapa" allowfullscreen loading="lazy"></iframe> -->
+          [EMBED_VIDEO]
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       4. O QUE TEM DENTRO (GRADE DE 6 CARTÕES)
+       ============================================================== -->
+  <section class="sec-paper sec-pad">
+    <div class="container">
+      <div class="center" style="max-width:660px; margin:0 auto;">
+        <p class="kicker">Anatomia de cada capítulo</p>
+        <h2 class="h2-title">O que você encontra em cada um dos 54 lugares?</h2>
+        <p style="margin-top:12px; color:var(--texto-suave); font-size:15.5px;">
+          Cada destino ocupa <strong>2 páginas coloridas</strong> em formato A4, organizadas de norte a sul em 5 partes por região.
+        </p>
+      </div>
+
+      <div class="grid-6">
+        <div class="card-light">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3>A história</h3>
+          <p>O que torna o lugar fora do comum, contada de forma direta, como em um bom documentário.</p>
+        </div>
+
+        <div class="card-light">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/></svg>
+          </div>
+          <h3>Em números</h3>
+          <p>Três números marcantes e verificados — datas, altitudes, distâncias ou extensões que dão escala ao lugar.</p>
+        </div>
+
+        <div class="card-light">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+          </div>
+          <h3>Mito × Verdade</h3>
+          <p>O que a internet exagera e o que as fontes históricas e científicas realmente confirmam.</p>
+        </div>
+
+        <div class="card-light">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+          </div>
+          <h3>Você sabia?</h3>
+          <p>Um detalhe curioso ou ligação inesperada que quase ninguém menciona sobre aquele território.</p>
+        </div>
+
+        <div class="card-light">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          </div>
+          <h3>Como chegar</h3>
+          <p>Cidade de apoio, acesso, melhor época, regras e custos estimados, além de uma dica prática.</p>
+        </div>
+
+        <div class="card-light">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Mapa de localização</h3>
+          <p>Onde o lugar fica no estado e no Brasil, elaborado com a malha oficial do IBGE.</p>
+        </div>
+      </div>
+
+      <div class="cta-center">
+        <!-- Link de checkout Kiwify configurado -->
+        <a href="https://pay.kiwify.com.br/pHIFmL7" class="btn-cta">QUERO O BRASIL ESTRANHO →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       5. FOLHEIE POR DENTRO
+       TROCAR: [PAGINA_1.png] até [PAGINA_6.png] pelas imagens reais do PDF
+       ============================================================== -->
+  <section class="sec-dark sec-pad">
+    <div class="container">
+      <div class="carousel-head">
+        <div>
+          <p class="kicker">Amostra real do PDF</p>
+          <h2 class="h2-title">Como é o livro por dentro?</h2>
+        </div>
+        <div class="carousel-arrows">
+          <button type="button" class="arrow-btn" id="prevBtn" aria-label="Página anterior">‹</button>
+          <button type="button" class="arrow-btn" id="nextBtn" aria-label="Próxima página">›</button>
+        </div>
+      </div>
+
+      <div class="carousel-track" id="carousel">
+        <figure class="page-slide">
+          <!-- TROCAR IMAGEM: [PAGINA_1.png] -->
+          <div class="page-frame"><img src="[PAGINA_1.png]" alt="Página de amostra: Fordlândia (PA)" loading="lazy"></div>
+          <figcaption>Fordlândia (PA) — história completa, mapa e ruínas industriais.</figcaption>
+        </figure>
+        <figure class="page-slide">
+          <!-- TROCAR IMAGEM: [PAGINA_2.png] -->
+          <div class="page-frame"><img src="[PAGINA_2.png]" alt="Página de amostra: Lençóis Maranhenses (MA)" loading="lazy"></div>
+          <figcaption>Lençóis Maranhenses (MA) — por que não é um deserto de verdade.</figcaption>
+        </figure>
+        <figure class="page-slide">
+          <!-- TROCAR IMAGEM: [PAGINA_3.png] -->
+          <div class="page-frame"><img src="[PAGINA_3.png]" alt="Página de amostra: Ilha da Queimada Grande (SP)" loading="lazy"></div>
+          <figcaption>Ilha da Queimada Grande (SP) — regras da Marinha e do ICMBio.</figcaption>
+        </figure>
+        <figure class="page-slide">
+          <!-- TROCAR IMAGEM: [PAGINA_4.png] -->
+          <div class="page-frame"><img src="[PAGINA_4.png]" alt="Página de amostra: Paranapiacaba (SP)" loading="lazy"></div>
+          <figcaption>Paranapiacaba (SP) — arquitetura britânica na serra paulista.</figcaption>
+        </figure>
+        <figure class="page-slide">
+          <!-- TROCAR IMAGEM: [PAGINA_5.png] -->
+          <div class="page-frame"><img src="[PAGINA_5.png]" alt="Página de amostra: Canudos (BA)" loading="lazy"></div>
+          <figcaption>Canudos (BA) — história do sertão, barragem e melhor época.</figcaption>
+        </figure>
+        <figure class="page-slide">
+          <!-- TROCAR IMAGEM: [PAGINA_6.png] -->
+          <div class="page-frame"><img src="[PAGINA_6.png]" alt="Página de amostra: Mapa geral e bônus" loading="lazy"></div>
+          <figcaption>Bônus finais — mapa geral, tabela de épocas e checklist.</figcaption>
+        </figure>
+      </div>
+
+      <div class="carousel-dots" id="dots" aria-label="Indicadores do carrossel"></div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       6. AMOSTRA DE LUGARES
+       ============================================================== -->
+  <section class="sec-paper sec-pad">
+    <div class="container">
+      <div class="center" style="max-width:640px; margin:0 auto;">
+        <p class="kicker">Alguns dos 54 capítulos</p>
+        <h2 class="h2-title">Quantos destes lugares você já conhece?</h2>
+      </div>
+
+      <div class="places-grid">
+        <article class="place-card">
+          <div class="place-meta tabular"><span class="num">Nº 07</span><span>PA · Norte</span></div>
+          <h3>Fordlândia</h3>
+          <p>A cidade americana que Henry Ford construiu no meio da Amazônia.</p>
+        </article>
+        <article class="place-card">
+          <div class="place-meta tabular"><span class="num">Nº 38</span><span>SP · Sudeste</span></div>
+          <h3>Ilha da Queimada Grande</h3>
+          <p>A ilha das cobras onde é proibido desembarcar.</p>
+        </article>
+        <article class="place-card">
+          <div class="place-meta tabular"><span class="num">Nº 21</span><span>MA · Nordeste</span></div>
+          <h3>Lençóis Maranhenses</h3>
+          <p>O deserto de areia branca que não é um deserto.</p>
+        </article>
+        <article class="place-card">
+          <div class="place-meta tabular"><span class="num">Nº 26</span><span>BA · Nordeste</span></div>
+          <h3>Canudos</h3>
+          <p>A cidade que reaparece quando a represa seca.</p>
+        </article>
+        <article class="place-card">
+          <div class="place-meta tabular"><span class="num">Nº 31</span><span>PE · Nordeste</span></div>
+          <h3>Fernando de Noronha</h3>
+          <p>O lugar brasileiro onde praticamente não se nasce.</p>
+        </article>
+        <article class="place-card">
+          <div class="place-meta tabular"><span class="num">Nº 41</span><span>ES · Sudeste</span></div>
+          <h3>Itaúnas</h3>
+          <p>A vila inteira que foi engolida pelas dunas em poucas décadas.</p>
+        </article>
+        <article class="place-card">
+          <div class="place-meta tabular"><span class="num">Nº 02</span><span>RR · Norte</span></div>
+          <h3>Monte Roraima</h3>
+          <p>A montanha de topo plano que inspirou &ldquo;O Mundo Perdido&rdquo;.</p>
+        </article>
+        <article class="place-card">
+          <div class="place-meta tabular"><span class="num">Nº 39</span><span>SP · Sudeste</span></div>
+          <h3>Paranapiacaba</h3>
+          <p>A vila ferroviária inglesa na neblina da serra paulista.</p>
+        </article>
+        <article class="place-card">
+          <div class="place-meta tabular"><span class="num">Nº 29</span><span>PB · Nordeste</span></div>
+          <h3>Pedra do Ingá</h3>
+          <p>Inscrições na rocha que ninguém decifrou até hoje.</p>
+        </article>
+        <article class="place-card">
+          <div class="place-meta tabular"><span class="num">Nº 48</span><span>PR · Sul</span></div>
+          <h3>Guaíra e as Sete Quedas</h3>
+          <p>A maior cachoeira em volume do mundo, que sumiu debaixo de uma represa.</p>
+        </article>
+        <div class="places-more">
+          <div class="big tabular">+ 44 lugares</div>
+          <p class="italic-lead" style="color:rgba(245,240,230,0.88); font-size:1.05rem;">
+            Incluindo Serra da Capivara (PI), Treze Tílias (SC) e dois destinos em cada estado e no Distrito Federal.
+          </p>
+        </div>
+      </div>
+
+      <div class="cta-center">
+        <!-- Link de checkout Kiwify configurado -->
+        <a href="https://pay.kiwify.com.br/pHIFmL7" class="btn-cta">QUERO O BRASIL ESTRANHO →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       7. PARA QUEM É
+       ============================================================== -->
+  <section class="sec-dark sec-pad">
+    <div class="container">
+      <div class="center" style="max-width:650px; margin:0 auto;">
+        <p class="kicker">Para quem foi feito</p>
+        <h2 class="h2-title">Este livro combina com você?</h2>
+      </div>
+      <div class="grid-4-dark">
+        <div class="card-dark">
+          <h3>Curioso de documentário</h3>
+          <p>Você assiste vídeos de geografia, história e fronteiras e gosta de entender o que torna cada lugar único.</p>
+        </div>
+        <div class="card-dark">
+          <h3>Viajante que foge do óbvio</h3>
+          <p>Você prefere destinos com história real fora do roteiro repetido das listas comuns.</p>
+        </div>
+        <div class="card-dark">
+          <h3>Estudante ou professor</h3>
+          <p>Repertório visual de geografia e história regional com mapas baseados no IBGE e fontes citadas.</p>
+        </div>
+        <div class="card-dark">
+          <h3>Quem procura um presente diferente</h3>
+          <p>Um PDF colorido A4 que pode ser lido no tablet ou impresso para quem gosta de mapas e curiosidades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       8. BÔNUS INCLUÍDOS (PARTE DO PRÓPRIO LIVRO)
+       ============================================================== -->
+  <section class="sec-paper sec-pad">
+    <div class="container">
+      <div class="center" style="max-width:650px; margin:0 auto;">
+        <p class="kicker">Dentro das 125 páginas</p>
+        <h2 class="h2-title">O que mais vem junto no próprio livro?</h2>
+      </div>
+      <div class="bonus-grid">
+        <div class="card-light">
+          <p class="kicker">Mapa Geral</p>
+          <h3>Os 54 lugares em um só mapa</h3>
+          <p>Veja rapidamente onde fica cada destino e monte roteiros por região ou proximidade.</p>
+        </div>
+        <div class="card-light">
+          <p class="kicker">Guia Rápido</p>
+          <h3>Tabela de época e acesso</h3>
+          <p>Melhor época e dificuldade de acesso de todos os 54 lugares em uma tabela direta.</p>
+        </div>
+        <div class="card-light">
+          <p class="kicker">Checklist</p>
+          <h3>&ldquo;Meu Brasil Estranho&rdquo;</h3>
+          <p>Uma lista com todos os 54 destinos para ir marcando os lugares que você já conhece.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       9. POR QUE CONFIAR
+       ============================================================== -->
+  <section class="sec-dark sec-pad">
+    <div class="container">
+      <div style="max-width:620px;">
+        <p class="kicker">Rigor editorial</p>
+        <h2 class="h2-title">Por que você pode confiar no conteúdo?</h2>
+        <div class="seal-date">Informações conferidas em dezembro de 2026</div>
+      </div>
+      <div class="trust-grid">
+        <div class="card-dark">
+          <h3>Fontes oficiais</h3>
+          <p>IBGE, ICMBio, Iphan, Unesco e estudos de universidades brasileiras.</p>
+        </div>
+        <div class="card-dark">
+          <h3>Lendas identificadas</h3>
+          <p>Relatos populares aparecem sempre marcados como lenda, separados do fato histórico.</p>
+        </div>
+        <div class="card-dark">
+          <h3>Mapas do IBGE</h3>
+          <p>Todos os mapas de localização usam a malha oficial do IBGE.</p>
+        </div>
+        <div class="card-dark">
+          <h3>Fotos reais com crédito</h3>
+          <p>Cada capítulo traz fotografia real do local com identificação da fonte.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       BLOCO OPCIONAL DE DEPOIMENTOS REAIS
+       ATENÇÃO: só descomente e preencha com depoimentos REAIS de leitores.
+       Nunca invente nomes, vendas ou avaliações em estrelas.
+       ============================================================== -->
+  <!--
+  <section class="sec-paper sec-pad">
+    <div class="container">
+      <div class="center">
+        <p class="kicker">Quem já leu</p>
+        <h2 class="h2-title">O que os leitores estão dizendo</h2>
+      </div>
+      [DEPOIMENTOS_REAIS]
+    </div>
+  </section>
+  -->
+
+  <!-- ==============================================================
+       10. OFERTA & 11. GARANTIA
+       ============================================================== -->
+  <section class="sec-paper sec-pad" id="oferta">
+    <div class="container">
+      <div class="offer-wrap">
+        <div class="offer-box">
+          <div class="offer-head">
+            <p class="kicker">Acesso imediato · Pagamento único</p>
+            <h2 style="font-size:2.2rem; color:var(--grafite);">Brasil Estranho</h2>
+            <p class="italic-lead" style="color:var(--texto-suave); margin-top:4px;">
+              PDF colorido A4 · 125 páginas · 54 lugares
+            </p>
+            <div class="price-row tabular">
+              <span class="price-cur">R$</span>
+              <span class="price-val">27,99</span>
+            </div>
+            <p style="font-size:14px; color:var(--texto-suave); margin-top:6px;">
+              à vista no <strong>Pix</strong> ou parcelado no <strong>cartão</strong>
+            </p>
+          </div>
+
+          <ul class="offer-list">
+            <li><span class="check-badge">✓</span><span>PDF colorido completo (125 páginas, tamanho A4)</span></li>
+            <li><span class="check-badge">✓</span><span>54 lugares — 2 em cada estado e no Distrito Federal</span></li>
+            <li><span class="check-badge">✓</span><span>História, mapa IBGE, Em números, Mito × Verdade e Como chegar</span></li>
+            <li><span class="check-badge">✓</span><span>Mapa geral com os 54 lugares reunidos</span></li>
+            <li><span class="check-badge">✓</span><span>Guia Rápido em tabela (época e dificuldade de acesso)</span></li>
+            <li><span class="check-badge">✓</span><span>Checklist &ldquo;Meu Brasil Estranho&rdquo; para marcar ou imprimir</span></li>
+            <li><span class="check-badge">✓</span><span>Envio imediato por e-mail após o pagamento</span></li>
+          </ul>
+
+          <!-- Link de checkout Kiwify configurado -->
+          <a href="https://pay.kiwify.com.br/pHIFmL7" class="btn-cta btn-cta-block btn-pulse">QUERO O BRASIL ESTRANHO →</a>
+
+          <div class="pay-trust">
+            <span>Pix</span>
+            <span>·</span>
+            <span>Cartão</span>
+            <span>·</span>
+            <span>Compra segura</span>
+          </div>
+        </div>
+
+        <!-- 11. GARANTIA -->
+        <div class="guarantee-box">
+          <div class="seal-7"><strong>7</strong><span>dias</span></div>
+          <div>
+            <h3 style="font-size:1.22rem; color:var(--grafite); margin-bottom:4px;">Garantia incondicional de 7 dias</h3>
+            <p style="font-size:14.5px; color:#4E4A42;">
+              Leia, folheie, use. Se não gostar, devolvemos <strong>100% do valor em até 7 dias</strong>, sem perguntas — direito previsto no Código de Defesa do Consumidor para compras on-line.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       12. PERGUNTAS FREQUENTES (ACORDEÃO)
+       ============================================================== -->
+  <section class="sec-dark sec-pad">
+    <div class="container">
+      <div class="center">
+        <p class="kicker">Dúvidas frequentes</p>
+        <h2 class="h2-title">Ainda ficou alguma dúvida?</h2>
+      </div>
+
+      <div class="faq-list" id="faq">
+        <div class="faq-item open">
+          <button type="button" class="faq-q"><span>Como recebo?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Você recebe um e-mail com o link para baixar o PDF logo após a confirmação do pagamento.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>É livro físico?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Não, é um e-book em PDF colorido tamanho A4. Você pode ler no celular, tablet ou computador — ou imprimir.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>Funciona no celular?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Sim. Abre direto no leitor de PDF do celular ou tablet, com zoom livre nos mapas e leitura off-line.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>Preciso ter assistido aos vídeos?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Não. Cada lugar é explicado do zero, com história, mapa, números marcantes e guia de como chegar.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>As informações de viagem são atuais?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Foram conferidas em dezembro de 2026; como horários e taxas podem mudar, cada lugar indica onde confirmar antes da viagem.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>Serve para estudar?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Sim. O livro reúne geografia, história regional, mapas feitos com a malha oficial do IBGE e distingue fatos de lendas.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>E se eu não gostar?</span><span class="faq-icon">+</span></button>
+          <div class="faq-a">Você tem 7 dias corridos de garantia incondicional para pedir o reembolso total, sem perguntas.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       13. CHAMADA FINAL
+       ============================================================== -->
+  <section class="sec-paper sec-pad">
+    <div class="container">
+      <div class="final-grid">
+        <div class="book-stage">
+          <div class="book-3d" style="width:225px;">
+            <!-- TROCAR IMAGEM: substitua [CAPA.png] -->
+            <img class="book-cover-img" src="[CAPA.png]" alt="Capa do e-book Brasil Estranho" loading="lazy">
+          </div>
+        </div>
+        <div>
+          <p class="kicker">54 lugares · 125 páginas · R$ 27,99</p>
+          <h2 class="h2-title" style="font-size:clamp(2.1rem,5.5vw,2.9rem);">
+            Existe um Brasil que não aparece no cartão-postal.
+          </h2>
+          <p class="italic-lead" style="margin-top:14px; font-size:1.12rem; color:#4E4A42;">
+            Abra o mapa, escolha seu próximo destino fora do roteiro e leia no celular ou no papel.
+          </p>
+          <div style="margin-top:24px;">
+            <!-- Link de checkout Kiwify configurado -->
+            <a href="https://pay.kiwify.com.br/pHIFmL7" class="btn-cta btn-pulse">QUERO O BRASIL ESTRANHO →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================================================
+       14. RODAPÉ
+       ============================================================== -->
+  <footer>
+    <p class="brand">Brasil no Mapa · youtube.com/@brasilnomapas</p>
+    <div class="footer-links">
+      <button type="button" data-modal="termos">Termos</button>
+      <button type="button" data-modal="privacidade">Privacidade</button>
+    </div>
+    <p class="legal">
+      Este produto não garante nenhum resultado. As informações de visitação podem mudar; confirme antes de viajar.
+    </p>
+  </footer>
+
+  <!-- ==============================================================
+       15. BARRA FIXA MOBILE (APÓS ROLAR ALÉM DO HERO)
+       ============================================================== -->
+  <div class="mobile-bar" id="mobileBar">
+    <div class="mobile-bar-price">
+      <strong class="tabular">R$ 27,99</strong>
+      <span>PDF · Garantia 7 dias</span>
+    </div>
+    <!-- Link de checkout Kiwify configurado -->
+    <a href="https://pay.kiwify.com.br/pHIFmL7">R$ 27,99 · QUERO O MEU</a>
+  </div>
+
+  <!-- MODAL DE TERMOS / PRIVACIDADE -->
+  <div class="modal-bg" id="modalBg" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Fechar">×</button>
+      <h3 id="modalTitle"></h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    // 1. Barra fixa mobile aparece depois que o leitor rola além do hero
+    const hero = document.getElementById('hero');
+    const mobileBar = document.getElementById('mobileBar');
+    if (hero && mobileBar && 'IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        mobileBar.classList.toggle('visible', !entry.isIntersecting);
+      }, { threshold: 0.08 }).observe(hero);
+    }
+
+    // 2. Carrossel de páginas de amostra
+    const carousel = document.getElementById('carousel');
+    const dotsWrap = document.getElementById('dots');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    if (carousel && dotsWrap) {
+      const slides = Array.from(carousel.children);
+      let current = 0;
+
+      slides.forEach((_, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'dot-btn' + (idx === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', 'Ir para página ' + (idx + 1));
+        dot.addEventListener('click', () => goTo(idx));
+        dotsWrap.appendChild(dot);
+      });
+
+      const updateUI = (idx) => {
+        current = Math.max(0, Math.min(slides.length - 1, idx));
+        Array.from(dotsWrap.children).forEach((d, i) => d.classList.toggle('active', i === current));
+        if (prevBtn) prevBtn.disabled = current === 0;
+        if (nextBtn) nextBtn.disabled = current === slides.length - 1;
+      };
+
+      const goTo = (idx) => {
+        const clamped = Math.max(0, Math.min(slides.length - 1, idx));
+        carousel.scrollTo({ left: slides[clamped].offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
+        updateUI(clamped);
+      };
+
+      if (prevBtn) prevBtn.addEventListener('click', () => goTo(current - 1));
+      if (nextBtn) nextBtn.addEventListener('click', () => goTo(current + 1));
+      carousel.addEventListener('scroll', () => {
+        const step = slides[0].offsetWidth + 16;
+        updateUI(Math.round(carousel.scrollLeft / step));
+      }, { passive: true });
+      updateUI(0);
+    }
+
+    // 3. Acordeão do FAQ
+    document.querySelectorAll('.faq-q').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const wasOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach((el) => el.classList.remove('open'));
+        if (!wasOpen) item.classList.add('open');
+      });
+    });
+
+    // 4. Modais de Termos e Privacidade (sem sair da página)
+    const modalBg = document.getElementById('modalBg');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBody = document.getElementById('modalBody');
+    const legalContent = {
+      termos: {
+        title: 'Termos de Uso',
+        html: '<p>O e-book <strong>Brasil Estranho</strong> é um produto digital de uso pessoal e intransferível, protegido por direitos autorais do canal Brasil no Mapa.</p><p>É permitida a impressão para leitura própria ou uso didático citado. É proibida a revenda ou redistribuição pública do arquivo PDF.</p>'
+      },
+      privacidade: {
+        title: 'Política de Privacidade',
+        html: '<p>Os dados de pagamento são processados exclusivamente pela plataforma do checkout em ambiente criptografado.</p><p>Seu e-mail é usado apenas para enviar o acesso ao PDF e oferecer suporte ou reembolso dentro do prazo de 7 dias.</p>'
+      }
+    };
+    document.querySelectorAll('[data-modal]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const data = legalContent[btn.getAttribute('data-modal')];
+        if (!data) return;
+        modalTitle.textContent = data.title;
+        modalBody.innerHTML = data.html;
+        modalBg.classList.add('open');
+      });
+    });
+    document.getElementById('modalClose').addEventListener('click', () => modalBg.classList.remove('open'));
+    modalBg.addEventListener('click', (e) => { if (e.target === modalBg) modalBg.classList.remove('open'); });
+    window.addEventListener('keydown', (e) => { if (e.key === 'Escape') modalBg.classList.remove('open'); });
+  </script>
+</body>
+</html>
